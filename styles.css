@@ -1,0 +1,115 @@
+body {
+  height:100vh;
+  margin:0;
+  padding:0;
+  background-image: url("images/Background2.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color:white;
+}
+.navbar{
+  display:flex;
+  justify-content: space-between;
+  padding:0px 100px 0px 50px;
+  height: 70px;
+  align-items: center;
+}
+.links{
+  display:flex;
+  list-style: none;
+  gap:40px;
+}
+.links li{
+  font-size: 19px;
+  color:orange;
+}
+.logo{
+  font-size: 30px;
+  color:orange;
+  font-weight: 600;
+}
+.nav-1{
+  display: flex;
+  align-items: center;
+  gap:120px;
+}
+.icons{
+  display:flex;
+  gap:35px;
+}
+.icons i{
+  font-size: 25px;
+  color:black;
+}
+.hero{
+  display: flex;
+  align-items: center;
+  gap:150px;
+  margin-top: 50px;
+}
+.left{
+  display: flex;
+  flex-direction: column;
+  padding-left: 240px;
+  align-items: start;
+}
+.left-1{
+  font-size: 30px;
+  font-style: italic;
+}
+.left-2{
+  font-size: 85px;
+  font-weight:25px
+  }
+  .left-3{
+  font-size: 27px;
+  font-style: italic;
+  color: orange;
+}
+.left-4{
+  border:2px solid white;
+  border-radius:30px;
+  padding: 5px 15px;
+
+}
+#food{
+  background: url("images/food.png");
+  width:500px;
+  height:500px;
+  background-size: cover;
+}
+.food{
+  border:2px solid white;
+  border-radius: 50%;
+}
+#food1,#food2,#food3,#food4{
+  border:2px solid white;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+} 
+.items{
+  display:flex;
+  padding-left: 150px;
+  margin-bottom: 50px;
+  gap:20px;
+}
+#food1{
+  background: url("images/food1.png");
+  background-size: cover;
+}
+#food2{
+  background: url("images/food2.png");
+  background-size: cover;
+}
+#food3{
+  background: url("images/food3.png");
+  background-size: cover;
+}
+#food4{
+  background: url("images/food4.png");
+  background-size: cover;
+}
+
+  
