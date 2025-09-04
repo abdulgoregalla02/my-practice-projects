@@ -111,5 +111,120 @@ body {
   background: url("images/food4.png");
   background-size: cover;
 }
+/*Media Querries*/
+/* Default styles are already written (for desktop/laptop view) */
+
+/* Tablets (width ≤ 1024px) */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 0px 50px;
+  }
+
+  .nav-1 {
+    gap: 60px;
+  }
+
+  .hero {
+    flex-direction: column;
+    gap: 50px;
+    margin-top: 30px;
+  }
+
+  .left {
+    padding-left: 50px;
+    align-items: center;
+    text-align: center;
+  }
+
+  #food {
+    width: 350px;
+    height: 350px;
+  }
+
+  .items {
+    justify-content: center;
+    padding-left: 0;
+    flex-wrap: wrap;
+  }
+}
+
+/* Mobile Devices (width ≤ 768px) */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    height: auto;
+    padding: 10px;
+  }
+
+  .links {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .icons {
+    gap: 20px;
+  }
+
+  .left-2 {
+    font-size: 50px;
+  }
+
+  .left-1, .left-3 {
+    font-size: 20px;
+  }
+
+  #food {
+    width: 250px;
+    height: 250px;
+  }
+
+  .items {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+  }
+
+  #food1, #food2, #food3, #food4 {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+/* Small Phones (width ≤ 480px) */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 22px;
+  }
+
+  .links li {
+    font-size: 16px;
+  }
+
+  .left-2 {
+    font-size: 35px;
+  }
+
+  .left-1, .left-3 {
+    font-size: 16px;
+  }
+
+  #food {
+    width: 200px;
+    height: 200px;
+  }
+
+  #food1, #food2, #food3, #food4 {
+    width: 70px;
+    height: 70px;
+  }
+
+  .items {
+    gap: 10px;
+  }
+}
+
 
   
